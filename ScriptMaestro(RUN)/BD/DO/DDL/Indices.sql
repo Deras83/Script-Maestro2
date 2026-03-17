@@ -1,0 +1,9 @@
+CREATE INDEX IX_Telefono_Persona ON Telefono(PersonaId);
+CREATE INDEX IX_Propietario_Persona ON Propietario(PersonaId);
+CREATE INDEX IX_Inquilino_Persona ON Inquilino(PersonaId);
+CREATE INDEX IX_Referencia_Persona ON Referencia(PersonaId);
+CREATE INDEX IX_Propiedad_TipoPropiedad ON Propiedad(TipoPropiedadId);
+CREATE INDEX IX_Contrato_Inquilino ON Contrato(InquilinoId);
+CREATE INDEX IX_Contrato_Propietario ON Contrato(PropietarioId);
+CREATE INDEX IX_Contrato_TipoContrato ON Contrato(TipoContratoId);
+CREATE INDEX IX_Contrato_EstadoContrato ON Contrato(EstadoContratoId);
