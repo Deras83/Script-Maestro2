@@ -1,0 +1,11 @@
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 8500.00, 8500.00, 'Pago puntual', 1, 1, 1, 1);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 6500.00, 6500.00, 'Pago con retraso de 5 días', 1, 2, 2, 2);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 15000.00, 15000.00, 'Local comercial activo', 1, 3, 3, 3);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 12000.00, 12000.00, 'Oficina corporativa activa', 1, 4, 4, 4);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 10000.00, 10000.00, 'Bodega con acceso completo', 1, 5, 5, 5);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'D', 'V', NULL, NULL, 0.00, 0.00, 'Disponible para venta', 2, 6, 6, 6);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 9000.00, 9000.00, 'Inquilino puntual', 2, 7, 7, 7);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 7500.00, 7500.00, 'Contrato con opción de compra', 2, 8, 8, 8);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'M', 'A', DATE '2024-02-01', NULL, 0.00, 0.00, 'En mantenimiento de techo', 2, 9, 9, 9);
+INSERT INTO DetalleOcupacionPropiedad VALUES (seq_detalle_ocupacion_propiedad.NEXTVAL, 'O', 'A', DATE '2024-02-01', DATE '2025-02-01', 5000.00, 5000.00, 'Estudio universitario ocupado', 2, 10, 10, 10);
+COMMIT;

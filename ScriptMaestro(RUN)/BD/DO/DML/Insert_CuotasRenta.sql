@@ -1,0 +1,11 @@
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 1', DATE '2024-02-05', 8500.00, 8500.00, DATE '2024-02-05', 'C', 0, 0.00, 1);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 2', DATE '2024-03-05', 8500.00, 8500.00, DATE '2024-03-05', 'C', 0, 0.00, 1);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 3', DATE '2024-04-05', 8500.00, 0.00, NULL, 'P', 0, 0.00, 1);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 1', DATE '2024-02-05', 6500.00, 6500.00, DATE '2024-02-05', 'C', 0, 0.00, 2);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 2', DATE '2024-03-05', 6500.00, 0.00, NULL, 'V', 15, 325.00, 2);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 1', DATE '2024-02-01', 15000.00, 15000.00, DATE '2024-02-01', 'C', 0, 0.00, 3);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 2', DATE '2024-03-01', 15000.00, 15000.00, DATE '2024-03-01', 'C', 0, 0.00, 3);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 1', DATE '2024-02-05', 12000.00, 12000.00, DATE '2024-02-05', 'C', 0, 0.00, 4);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 1', DATE '2024-02-01', 10000.00, 10000.00, DATE '2024-02-01', 'C', 0, 0.00, 5);
+INSERT INTO CuotasRenta VALUES (seq_cuotas_renta.NEXTVAL, 'Cuota 2', DATE '2024-03-01', 10000.00, 0.00, NULL, 'P', 0, 0.00, 5);
+COMMIT;

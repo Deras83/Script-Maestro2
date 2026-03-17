@@ -1,0 +1,16 @@
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Casa', 'Vivienda unifamiliar independiente', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Apartamento', 'Unidad habitacional en edificio', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Local Comercial', 'Espacio destinado a actividades comerciales', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Oficina', 'Espacio destinado a actividades administrativas', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Bodega', 'Espacio para almacenamiento', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Terreno', 'Lote de terreno sin construcción', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Quinta', 'Propiedad rural con casa de campo', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Duplex', 'Vivienda de dos plantas independiente', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Penthouse', 'Apartamento de lujo en último piso', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Galera', 'Espacio industrial o de producción', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Villa', 'Residencia de lujo con jardín', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Condominio', 'Unidad en complejo residencial cerrado', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Townhouse', 'Casa adosada en hilera', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Estudio', 'Apartamento de un solo ambiente', 'A');
+INSERT INTO TipoPropiedad VALUES (seq_tipo_propiedad.NEXTVAL, 'Finca', 'Propiedad agrícola o ganadera', 'I');
+COMMIT;

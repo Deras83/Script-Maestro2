@@ -1,0 +1,16 @@
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Preventivo', 'General', 'Mantenimiento programado para prevenir fallas', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Correctivo', 'General', 'Reparación de daños o fallas existentes', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Eléctrico', 'Electricidad', 'Revisión y reparación del sistema eléctrico', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Plomería', 'Fontanería', 'Reparación de tuberías y sistemas de agua', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Pintura', 'Acabados', 'Trabajos de pintura interior y exterior', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Carpintería', 'Acabados', 'Reparación de puertas, ventanas y muebles', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Aire Acondicionado', 'Climatización', 'Mantenimiento de equipos de climatización', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Jardinería', 'Exteriores', 'Mantenimiento de áreas verdes y jardines', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Limpieza General', 'Limpieza', 'Servicio de limpieza profunda del inmueble', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Techado', 'Estructura', 'Reparación y mantenimiento de techos', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Impermeabilización', 'Estructura', 'Aplicación de impermeabilizante en superficies', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Seguridad', 'Sistemas', 'Mantenimiento de sistemas de seguridad', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Gas', 'Instalaciones', 'Revisión y reparación de instalaciones de gas', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Piscina', 'Exteriores', 'Mantenimiento y limpieza de piscina', 'A');
+INSERT INTO TipoMantenimiento VALUES (seq_tipo_mantenimiento.NEXTVAL, 'Ascensor', 'Sistemas', 'Mantenimiento de ascensores y montacargas', 'I');
+COMMIT;

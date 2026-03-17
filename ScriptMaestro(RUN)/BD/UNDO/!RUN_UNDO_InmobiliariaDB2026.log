@@ -1,0 +1,68 @@
+SQL> 
+SQL> PROMPT *** Iniciando la Ejecucion de Comandos ****
+*** Iniciando la Ejecucion de Comandos ****
+SQL> 
+SQL> Select banner from v$version;
+
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+SQL> 
+SQL> select 'Instancia=' || sys_context('USERENV','DB_NAME') as INSTANCIA FROM DUAL
+  2  UNION ALL
+  3  select 'Database =' || global_name from global_name
+  4  UNION ALL
+  5  Select 'Usuario  =' || USER AS USUARIO FROM DUAL
+  6  UNION ALL
+  7  Select 'Fecha    =' || to_char(SYSDATE,'DD/MON/YYYY HH:MM:SS AM') AS FECHA FROM DUAL;
+
+Instancia=XEPDB1
+Database =XEPDB1
+Usuario  =TEST_USER3
+Fecha    =27/MAR/2023 09:03:45 PM
+SQL> 
+SQL> 
+SQL> SET HEADING ON
+SQL> SET FEEDBACK ON
+SQL> SET ECHO ON
+SQL> 
+SQL> Prompt ***Inicio***
+***Inicio***
+SQL> 
+SQL> Prompt ***DDL***
+***DDL***
+SQL> Prompt ./DDL/PERSONA.sql
+./DDL/PERSONA.sql
+SQL> @ ./DDL/PERSONA.sql
+SQL> /*
+SQL>OHernandez@27Marzo2023: Eliminar el campo fecha de nacimiento
+SQL>*/
+SQL> 
+SQL> ALTER TABLE PERSONA DROP COLUMN FECHA_NACIMIENTO;
+
+Table PERSONA alterado.
+
+SQL> 
+SQL> Prompt ***DML***
+***DML***
+SQL> 
+SQL> Prompt ./DML/PERSONA.sql
+./DML/PERSONA.sql
+SQL> @ ./DML/PERSONA.sql
+SQL> /*
+SQL>OHernandez@27Marzo2023: Eliminar informaciÃ³n en persona
+SQL>*/
+SQL> 
+SQL> DELETE PERSONA WHERE IDPERSONA=1;
+
+1 fila eliminado
+
+SQL> 
+SQL> COMMIT;
+Confirmación terminada.
+SQL> 
+SQL> PROMPT ----------------------------------------------------------------------------------
+> PROMPT    FIN DE EJECUCION DE SCRIPTS
+----------------------------------------------------------------------------------
+PROMPT    FIN DE EJECUCION DE SCRIPTS
+SQL> PROMPT ----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+SQL> spool off

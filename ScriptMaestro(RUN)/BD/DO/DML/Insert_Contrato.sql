@@ -1,0 +1,16 @@
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-001', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 8500.00, 850.00, 'No se permiten mascotas', DATE '2024-01-30', DATE '2024-01-31', 1, 1, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-002', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 6500.00, 650.00, 'Incluye parqueo asignado', DATE '2024-01-30', DATE '2024-01-31', 2, 2, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-003', DATE '2024-02-01', DATE '2025-02-01', 'M', 1, 15000.00, 1500.00, 'Uso exclusivo comercial', DATE '2024-01-30', DATE '2024-01-31', 3, 3, 2, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-004', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 12000.00, 1200.00, 'Horario de oficina 6am-10pm', DATE '2024-01-30', DATE '2024-01-31', 4, 4, 7, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-005', DATE '2024-02-01', DATE '2025-02-01', 'M', 1, 10000.00, 1000.00, 'Acceso de lunes a sábado', DATE '2024-01-30', DATE '2024-01-31', 5, 5, 8, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-006', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 9000.00, 900.00, 'Incluye área de jardín', DATE '2024-01-30', DATE '2024-01-31', 6, 6, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-007', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 7500.00, 750.00, 'No subarrendamiento permitido', DATE '2024-01-30', DATE '2024-01-31', 7, 7, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-008', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 5000.00, 500.00, 'Servicios básicos incluidos', DATE '2024-01-30', DATE '2024-01-31', 8, 8, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-009', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 7000.00, 700.00, 'Máximo 4 personas', DATE '2024-01-30', DATE '2024-01-31', 9, 9, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-010', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 6000.00, 600.00, 'Sin modificaciones estructurales', DATE '2024-01-30', DATE '2024-01-31', 10, 10, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2023-001', DATE '2023-01-01', DATE '2024-01-01', 'M', 5, 7000.00, 700.00, 'Contrato vencido sin renovar', DATE '2022-12-28', DATE '2022-12-30', 11, 11, 1, 2);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-011', DATE '2024-02-01', DATE '2025-02-01', 'M', 5, 8000.00, 800.00, 'Incluye mantenimiento mensual', DATE '2024-01-30', DATE '2024-01-31', 12, 12, 1, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-012', DATE '2024-02-01', DATE '2025-02-01', 'T', 1, 45000.00, 4500.00, 'Pago trimestral anticipado', DATE '2024-01-30', DATE '2024-01-31', 13, 13, 2, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-013', DATE '2024-02-01', DATE '2026-02-01', 'M', 5, 12000.00, 1200.00, 'Contrato a dos años con opción de compra', DATE '2024-01-30', DATE '2024-01-31', 14, 14, 5, 1);
+INSERT INTO Contrato VALUES (seq_contrato.NEXTVAL, 'CONT-2024-014', DATE '2024-03-01', DATE '2025-03-01', 'M', 1, 9500.00, 950.00, 'Pendiente de firma del aval', DATE '2024-02-25', DATE '2024-02-26', 15, 15, 1, 6);
+COMMIT;

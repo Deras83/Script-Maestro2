@@ -1,0 +1,1 @@
+CREATE SEQUENCE seq_prioridad_mantenimiento START WITH 1 INCREMENT BY 1 NOCACHE;

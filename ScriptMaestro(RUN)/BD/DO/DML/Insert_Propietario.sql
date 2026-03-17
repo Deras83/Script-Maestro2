@@ -1,0 +1,16 @@
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 1, 5.00, '20123456789012', 'Banco Atlántida', 'A', 'Propietario principal');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 2, 4.50, '20234567890123', 'BAC Honduras', 'A', 'Pago quincenal');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 3, 5.00, '20345678901234', 'Banco Occidente', 'C', 'Propietario frecuente');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 4, 3.50, '20456789012345', 'Ficohsa', 'A', 'Segundo propietario');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 5, 4.00, '20567890123456', 'Banco Atlántida', 'C', 'Propietario inversionista');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 6, 5.00, '20678901234567', 'BAC Honduras', 'A', 'Cliente VIP');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 7, 3.00, '20789012345678', 'Ficohsa', 'A', 'Propietario nuevo');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 8, 4.50, '20890123456789', 'Banco Occidente', 'C', 'Varias propiedades');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 9, 5.00, '20901234567890', 'Banco Atlántida', 'A', 'Propietario activo');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 10, 4.00, '21012345678901', 'BAC Honduras', 'A', 'Pago mensual');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 11, 3.50, '21123456789012', 'Ficohsa', 'C', 'Propietario referido');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 12, 5.00, '21234567890123', 'Banco Atlántida', 'A', 'Propietario antiguo');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 13, 4.00, '21345678901234', 'BAC Honduras', 'C', 'Múltiples contratos');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 14, 4.50, '21456789012345', 'Banco Occidente', 'A', 'Propietario puntual');
+INSERT INTO Propietario VALUES (seq_propietario.NEXTVAL, 15, 3.00, '21567890123456', 'Ficohsa', 'A', 'Propietario ocasional');
+COMMIT;

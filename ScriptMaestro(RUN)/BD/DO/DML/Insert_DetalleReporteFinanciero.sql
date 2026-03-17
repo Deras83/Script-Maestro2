@@ -1,0 +1,11 @@
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Residencial', 68500.00, 8, 55.20, 'I', DATE '2024-01-31', 1, 1, 1);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Comercial', 25000.00, 2, 20.16, 'I', DATE '2024-01-31', 1, 3, 3);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Oficina', 12000.00, 1, 9.68, 'I', DATE '2024-01-31', 1, 4, 4);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Gastos Mantenimiento', 18500.00, 5, 14.92, 'E', DATE '2024-01-31', 1, 1, 1);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Residencial', 72000.00, 8, 54.55, 'I', DATE '2024-02-29', 2, 2, 2);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Comercial', 27000.00, 2, 20.45, 'I', DATE '2024-02-29', 2, 3, 3);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Gastos Mantenimiento', 20000.00, 6, 15.15, 'E', DATE '2024-02-29', 2, 2, 2);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Comisiones Agencia', 10500.00, 14, 7.95, 'E', DATE '2024-02-29', 2, 1, 1);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Depósitos Garantía', 45000.00, 10, 34.09, 'I', DATE '2024-01-31', 3, 5, 5);
+INSERT INTO DetalleReporteFinanciero VALUES (seq_detalle_reporte_financiero.NEXTVAL, 'Alquiler Bodega', 10000.00, 1, 8.47, 'I', DATE '2024-01-31', 1, 5, 5);
+COMMIT;

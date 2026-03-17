@@ -1,20 +1,60 @@
+/*
+-- -----------------------------------------------------------------------------------
+-- Autor           : Cristian Soler, Mario Deras
+-- Descripcion     : Elimina todas las vistas, packages, tablas y secuencias
+-- Fecha           : 16marzo2026
+-- -----------------------------------------------------------------------------------
+*/
 
-
-
--- Desactivar restricciones de foreign keys temporalmente
+-- =====================
+-- 1. ELIMINAR VIEWS
+-- =====================
 BEGIN
-   FOR c IN (SELECT constraint_name, table_name 
-             FROM user_constraints 
+   FOR v IN (SELECT view_name FROM user_views) LOOP
+      BEGIN
+         EXECUTE IMMEDIATE 'DROP VIEW ' || v.view_name;
+         DBMS_OUTPUT.PUT_LINE('✓ Vista ' || v.view_name || ' eliminada');
+      EXCEPTION
+         WHEN OTHERS THEN
+            DBMS_OUTPUT.PUT_LINE('  → ' || v.view_name || ': ' || SQLERRM);
+      END;
+   END LOOP;
+END;
+/
+
+-- =====================
+-- 2. ELIMINAR PACKAGES
+-- =====================
+BEGIN
+   FOR p IN (SELECT object_name FROM user_objects WHERE object_type = 'PACKAGE') LOOP
+      BEGIN
+         EXECUTE IMMEDIATE 'DROP PACKAGE ' || p.object_name;
+         DBMS_OUTPUT.PUT_LINE('✓ Package ' || p.object_name || ' eliminado');
+      EXCEPTION
+         WHEN OTHERS THEN
+            DBMS_OUTPUT.PUT_LINE('  → ' || p.object_name || ': ' || SQLERRM);
+      END;
+   END LOOP;
+END;
+/
+
+-- =====================
+-- 3. DESACTIVAR FKs
+-- =====================
+BEGIN
+   FOR c IN (SELECT constraint_name, table_name
+             FROM user_constraints
              WHERE constraint_type = 'R') LOOP
-      EXECUTE IMMEDIATE 'ALTER TABLE ' || c.table_name || 
+      EXECUTE IMMEDIATE 'ALTER TABLE ' || c.table_name ||
                         ' DISABLE CONSTRAINT ' || c.constraint_name;
    END LOOP;
 END;
 /
 
--- Eliminar tablas en orden inverso (hijas primero, padres después)
+-- =====================
+-- 4. ELIMINAR TABLAS
+-- =====================
 BEGIN
-   -- Tablas de reportes y detalles (las más dependientes)
    FOR t IN (
       SELECT table_name FROM user_tables WHERE table_name IN (
          'HISTORIALOCUPACION',
@@ -57,7 +97,7 @@ BEGIN
          'TIPOPROPIEDAD',
          'PERSONA'
       )
-      ORDER BY CASE table_name  -- Orden manual para asegurar dependencias
+      ORDER BY CASE table_name
          WHEN 'HISTORIALOCUPACION' THEN 1
          WHEN 'DETALLEOCUPACIONPROPIEDAD' THEN 2
          WHEN 'REPORTEOCUPACION' THEN 3
@@ -101,7 +141,7 @@ BEGIN
       END
    ) LOOP
       BEGIN
-         EXECUTE IMMEDIATE 'DROP TABLE ' || t.table_name || 
+         EXECUTE IMMEDIATE 'DROP TABLE ' || t.table_name ||
                            ' CASCADE CONSTRAINTS PURGE';
          DBMS_OUTPUT.PUT_LINE('✓ Tabla ' || t.table_name || ' eliminada');
       EXCEPTION
@@ -112,12 +152,18 @@ BEGIN
 END;
 /
 
--- Eliminar secuencias
+-- =====================
+-- 5. ELIMINAR SECUENCIAS
+-- =====================
 BEGIN
    FOR s IN (SELECT sequence_name FROM user_sequences) LOOP
-      EXECUTE IMMEDIATE 'DROP SEQUENCE ' || s.sequence_name;
-      DBMS_OUTPUT.PUT_LINE('✓ Secuencia ' || s.sequence_name || ' eliminada');
+      BEGIN
+         EXECUTE IMMEDIATE 'DROP SEQUENCE ' || s.sequence_name;
+         DBMS_OUTPUT.PUT_LINE('✓ Secuencia ' || s.sequence_name || ' eliminada');
+      EXCEPTION
+         WHEN OTHERS THEN
+            DBMS_OUTPUT.PUT_LINE('  → ' || s.sequence_name || ': ' || SQLERRM);
+      END;
    END LOOP;
 END;
 /
-

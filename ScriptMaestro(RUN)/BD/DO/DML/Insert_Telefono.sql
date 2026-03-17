@@ -1,0 +1,16 @@
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9901-1234', 1);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9902-5678', 2);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9903-9012', 3);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9904-3456', 4);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9905-7890', 5);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9906-1234', 6);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9907-5678', 7);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9908-9012', 8);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9909-3456', 9);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9910-7890', 10);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9911-1234', 11);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9912-5678', 12);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9913-9012', 13);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9914-3456', 14);
+INSERT INTO Telefono VALUES (seq_telefono.NEXTVAL, '9915-7890', 15);
+COMMIT;

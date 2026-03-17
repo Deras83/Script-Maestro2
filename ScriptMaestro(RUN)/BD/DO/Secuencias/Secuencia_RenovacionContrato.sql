@@ -1,0 +1,1 @@
+CREATE SEQUENCE seq_renovacion_contrato START WITH 1 INCREMENT BY 1 NOCACHE;

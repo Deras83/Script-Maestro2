@@ -1,0 +1,16 @@
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Habitaciones', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Baños', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Parqueos', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Área Construida', 'm²', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Área Terreno', 'm²', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Pisos', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Bodega', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Piscina', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Jardín', 'm²', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Balcón', 'm²', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Terraza', 'm²', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Cuarto de Servicio', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Sala de Estar', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Comedor', 'Unidades', 'A');
+INSERT INTO CaracteristicasPropiedad VALUES (seq_caracteristicas_propiedad.NEXTVAL, 'Cocina', 'Unidades', 'A');
+COMMIT;

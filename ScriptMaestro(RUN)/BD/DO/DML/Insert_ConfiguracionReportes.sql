@@ -1,0 +1,7 @@
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'FI', 'Reporte Financiero Mensual', 'Reporte de ingresos y egresos del mes', '{"periodo":"mensual","moneda":"LPS"}', 'M', 'A', DATE '2024-01-10', 1);
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'OC', 'Reporte Ocupación Mensual', 'Reporte de ocupación de propiedades del mes', '{"periodo":"mensual","incluir_vacias":true}', 'M', 'A', DATE '2024-01-10', 2);
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'FI', 'Reporte Financiero Semanal', 'Reporte de transacciones de la semana', '{"periodo":"semanal","moneda":"LPS"}', 'S', 'A', DATE '2024-01-11', 1);
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'OC', 'Reporte Contratos por Vencer', 'Contratos próximos a vencer en 30 días', '{"dias_alerta":30}', 'D', 'A', DATE '2024-01-12', 3);
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'FI', 'Reporte Morosidad', 'Reporte de cuotas vencidas y con retraso', '{"dias_mora":1,"incluir_recargos":true}', 'S', 'A', DATE '2024-01-13', 5);
+INSERT INTO ConfiguracionReportes VALUES (seq_configuracion_reportes.NEXTVAL, 'OC', 'Reporte Mantenimientos Activos', 'Solicitudes de mantenimiento en proceso', '{"estados":["pendiente","en_proceso"]}', 'D', 'A', DATE '2024-01-14', 4);
+COMMIT;

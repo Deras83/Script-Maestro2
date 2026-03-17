@@ -1,0 +1,16 @@
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 1, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 2, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 3, 'Jurídico');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 4, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 5, 'Jurídico');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 6, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'I', 7, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 8, 'Jurídico');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 9, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 10, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'I', 11, 'Jurídico');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 12, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 13, 'Natural');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'I', 14, 'Jurídico');
+INSERT INTO Inquilino VALUES (seq_inquilino.NEXTVAL, 'A', 15, 'Natural');
+COMMIT;

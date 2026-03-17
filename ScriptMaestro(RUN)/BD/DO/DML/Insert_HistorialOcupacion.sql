@@ -1,0 +1,11 @@
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 8500.00, 'A', 'Inicio de contrato nuevo', DATE '2024-01-31', 1, 1, 1, 1);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 6500.00, 'A', 'Inicio de contrato nuevo', DATE '2024-01-31', 1, 2, 2, 2);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 15000.00, 'A', 'Inicio contrato comercial', DATE '2024-01-31', 2, 3, 3, 3);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 12000.00, 'A', 'Inicio contrato oficina', DATE '2024-01-31', 3, 4, 4, 4);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 10000.00, 'A', 'Inicio contrato bodega', DATE '2024-01-31', 4, 5, 5, 5);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2023-01-01', DATE '2024-01-01', 7000.00, 'I', 'Contrato vencido sin renovación', DATE '2024-01-02', 5, 11, 11, 11);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 9000.00, 'A', 'Renovación de contrato anterior', DATE '2024-01-31', 1, 6, 6, 6);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 7500.00, 'A', 'Nuevo inquilino asignado', DATE '2024-01-31', 2, 7, 7, 7);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 5000.00, 'A', 'Inicio contrato estudio', DATE '2024-01-31', 3, 10, 10, 10);
+INSERT INTO HistorialOcupacion VALUES (seq_historial_ocupacion.NEXTVAL, DATE '2024-02-01', NULL, 6000.00, 'A', 'Inquilino ejecutivo nuevo', DATE '2024-01-31', 4, 12, 12, 12);
+COMMIT;

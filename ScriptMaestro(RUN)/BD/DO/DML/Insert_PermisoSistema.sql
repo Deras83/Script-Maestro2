@@ -1,0 +1,16 @@
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Crear', 'Permite crear nuevos registros en el sistema', 'A', 'General');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Leer', 'Permite consultar y visualizar registros', 'A', 'General');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Actualizar', 'Permite modificar registros existentes', 'A', 'General');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Eliminar', 'Permite eliminar registros del sistema', 'A', 'General');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Crear Contrato', 'Permite crear y registrar nuevos contratos', 'A', 'Contratos');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Aprobar Contrato', 'Permite aprobar contratos pendientes de validación', 'A', 'Contratos');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Cancelar Contrato', 'Permite cancelar contratos vigentes', 'A', 'Contratos');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Ver Reportes', 'Permite visualizar reportes financieros y de ocupación', 'A', 'Reportes');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Generar Reportes', 'Permite generar y exportar reportes del sistema', 'A', 'Reportes');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Gestionar Pagos', 'Permite registrar y gestionar transacciones de pago', 'A', 'Finanzas');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Ver Pagos', 'Permite consultar transacciones y pagos registrados', 'A', 'Finanzas');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Gestionar Usuarios', 'Permite crear y administrar usuarios del sistema', 'A', 'Usuarios');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Gestionar Propiedades', 'Permite registrar y modificar propiedades', 'A', 'Propiedades');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Gestionar Mantenimiento', 'Permite crear y dar seguimiento a solicitudes de mantenimiento', 'A', 'Mantenimiento');
+INSERT INTO PermisoSistema VALUES (seq_permiso_sistema.NEXTVAL, 'Configurar Sistema', 'Permite modificar configuraciones generales del sistema', 'A', 'Administración');
+COMMIT;

@@ -1,0 +1,11 @@
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Administrador', 'Acceso total al sistema, gestión completa de usuarios y configuraciones', 10, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Gerente', 'Acceso a reportes, contratos y gestión operativa general', 8, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Agente Inmobiliario', 'Gestión de propiedades, contratos e inquilinos asignados', 6, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Contador', 'Acceso a módulos financieros, transacciones y reportes', 5, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Recepcionista', 'Registro de personas, consultas básicas y atención al cliente', 3, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Técnico Mantenimiento', 'Gestión de solicitudes y reportes de mantenimiento', 4, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Propietario', 'Consulta de sus propiedades, contratos y pagos recibidos', 2, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Inquilino', 'Consulta de su contrato, cuotas y solicitudes de mantenimiento', 1, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Auditor', 'Acceso de solo lectura a todos los módulos del sistema', 7, 'A');
+INSERT INTO RolesSistema VALUES (seq_roles_sistema.NEXTVAL, 'Soporte', 'Acceso para soporte técnico y resolución de incidencias', 9, 'I');
+COMMIT;

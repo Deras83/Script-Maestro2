@@ -1,0 +1,16 @@
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Familiar', 'Hermano del inquilino', 1);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Laboral', 'Jefe directo', 2);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Personal', 'Amigo de confianza', 3);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Familiar', 'Padre del inquilino', 4);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Laboral', 'Compañero de trabajo', 5);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Personal', 'Vecino de años', 6);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Familiar', 'Cónyuge del inquilino', 7);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Laboral', 'Supervisor inmediato', 8);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Personal', 'Amigo universitario', 9);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Familiar', 'Tío del inquilino', 10);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Laboral', 'Socio de negocio', 11);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Personal', 'Conocido de iglesia', 12);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Familiar', 'Prima del inquilino', 13);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Laboral', 'Gerente de empresa', 14);
+INSERT INTO Referencia VALUES (seq_referencia.NEXTVAL, 'Personal', 'Amigo de infancia', 15);
+COMMIT;

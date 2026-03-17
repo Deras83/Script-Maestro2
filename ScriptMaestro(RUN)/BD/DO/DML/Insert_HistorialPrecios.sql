@@ -1,0 +1,16 @@
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 8500.00, DATE '2024-01-15', NULL, 1, 'Precio inicial de alquiler', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 6500.00, DATE '2024-01-16', NULL, 2, 'Precio inicial de alquiler', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 15000.00, DATE '2024-01-17', NULL, 3, 'Precio inicial alquiler comercial', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 12000.00, DATE '2024-01-18', NULL, 4, 'Precio inicial alquiler oficina', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 10000.00, DATE '2024-01-19', NULL, 5, 'Precio inicial alquiler bodega', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'V', 3500000.00, DATE '2024-01-20', NULL, 6, 'Precio inicial de venta', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 9000.00, DATE '2024-01-21', NULL, 7, 'Precio inicial de alquiler', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'V', 8500000.00, DATE '2024-01-22', NULL, 8, 'Precio inicial de venta penthouse', 'USD');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 7500.00, DATE '2024-01-23', NULL, 9, 'Precio inicial de alquiler', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 5000.00, DATE '2024-01-24', NULL, 10, 'Precio inicial estudio', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 7000.00, DATE '2024-01-25', NULL, 11, 'Precio inicial de alquiler', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'A', 6000.00, DATE '2024-01-26', NULL, 12, 'Precio inicial apartamento ejecutivo', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'V', 5000000.00, DATE '2024-01-27', NULL, 13, 'Precio inicial de venta local', 'LPS');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'V', 12000000.00, DATE '2024-01-28', NULL, 14, 'Precio inicial villa de lujo', 'USD');
+INSERT INTO HistorialPrecios VALUES (seq_historial_precios.NEXTVAL, 'V', 2500000.00, DATE '2024-01-29', NULL, 15, 'Precio inicial finca', 'LPS');
+COMMIT;

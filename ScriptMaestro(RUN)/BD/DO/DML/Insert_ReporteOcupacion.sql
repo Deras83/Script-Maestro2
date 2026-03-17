@@ -1,0 +1,6 @@
+INSERT INTO ReporteOcupacion VALUES (seq_reporte_ocupacion.NEXTVAL, DATE '2024-02-01', DATE '2024-01-31', 15, 13, 1, 1, 86.67, 2, 11, 125000.00, '118500', 2, '{"tasa_crecimiento":"5%"}', '/reportes/ocup_enero2024.pdf', 'A', 1);
+INSERT INTO ReporteOcupacion VALUES (seq_reporte_ocupacion.NEXTVAL, DATE '2024-03-01', DATE '2024-02-29', 15, 14, 1, 0, 93.33, 2, 12, 132000.00, '130000', 1, '{"tasa_crecimiento":"7%"}', '/reportes/ocup_febrero2024.pdf', 'A', 1);
+INSERT INTO ReporteOcupacion VALUES (seq_reporte_ocupacion.NEXTVAL, DATE '2024-01-08', DATE '2024-01-07', 15, 12, 2, 1, 80.00, 2, 10, 118000.00, '105000', 3, '{"tasa_crecimiento":"3%"}', '/reportes/ocup_sem1_enero2024.pdf', 'A', 2);
+INSERT INTO ReporteOcupacion VALUES (seq_reporte_ocupacion.NEXTVAL, DATE '2024-02-15', DATE '2024-02-14', 15, 13, 1, 1, 86.67, 2, 11, 128000.00, '122000', 2, '{"tasa_crecimiento":"6%"}', '/reportes/ocup_q1_feb2024.pdf', 'A', 2);
+INSERT INTO ReporteOcupacion VALUES (seq_reporte_ocupacion.NEXTVAL, DATE '2024-01-02', DATE '2024-01-01', 15, 11, 3, 1, 73.33, 3, 8, 110000.00, '98000', 4, '{"tasa_crecimiento":"2%"}', '/reportes/ocup_inicio_enero2024.pdf', 'A', 3);
+COMMIT;

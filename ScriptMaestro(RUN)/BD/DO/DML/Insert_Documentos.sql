@@ -1,0 +1,7 @@
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'C', 'Contrato de Arrendamiento CONT-2024-001', '/docs/contratos/cont2024001.pdf', DATE '2024-01-30', DATE '2025-02-01', 'Contrato firmado por ambas partes', DATE '2024-01-31', 1);
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'C', 'Contrato de Arrendamiento CONT-2024-002', '/docs/contratos/cont2024002.pdf', DATE '2024-01-30', DATE '2025-02-01', 'Contrato firmado por ambas partes', DATE '2024-01-31', 2);
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'F', 'Factura Mantenimiento Eléctrico Feb-2024', '/docs/facturas/fact001.pdf', DATE '2024-02-12', DATE '2024-02-12', 'Factura por reparación eléctrica', DATE '2024-02-12', 1);
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'F', 'Factura Mantenimiento Plomería Feb-2024', '/docs/facturas/fact002.pdf', DATE '2024-02-13', DATE '2024-02-13', 'Factura por reparación tubería', DATE '2024-02-13', 2);
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'C', 'Contrato Comercial CONT-2024-003', '/docs/contratos/cont2024003.pdf', DATE '2024-01-30', DATE '2025-02-01', 'Contrato local comercial', DATE '2024-01-31', 3);
+INSERT INTO Documentos VALUES (seq_documentos.NEXTVAL, 'P', 'Permiso Municipal Uso Comercial', '/docs/permisos/perm001.pdf', DATE '2024-01-15', DATE '2025-01-15', 'Permiso de operación comercial vigente', DATE '2024-01-20', 3);
+COMMIT;

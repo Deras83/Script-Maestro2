@@ -1,0 +1,11 @@
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Efectivo', 'Pago en efectivo directo al propietario o administrador', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Transferencia Bancaria', 'Transferencia electrónica entre cuentas bancarias', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Cheque', 'Pago mediante cheque bancario', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Tarjeta de Crédito', 'Pago con tarjeta de crédito mediante POS', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Tarjeta de Débito', 'Pago con tarjeta de débito mediante POS', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Depósito Bancario', 'Depósito directo en cuenta bancaria del propietario', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Pago Móvil', 'Pago mediante aplicación móvil bancaria', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'PayPal', 'Pago mediante plataforma PayPal', 'A');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Criptomoneda', 'Pago mediante monedas digitales', 'I');
+INSERT INTO MetodosPago VALUES (seq_metodos_pago.NEXTVAL, 'Orden de Pago', 'Pago mediante orden bancaria formal', 'A');
+COMMIT;

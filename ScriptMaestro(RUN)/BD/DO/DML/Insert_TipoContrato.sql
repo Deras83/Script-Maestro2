@@ -1,0 +1,16 @@
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler Residencial', 'Contrato para arrendamiento de inmuebles con uso habitacional', 6, 24, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler Comercial', 'Contrato para arrendamiento de locales con uso comercial', 12, 36, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Venta Directa', 'Contrato de compraventa de inmueble al contado', 1, 1, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Venta Financiada', 'Contrato de compraventa con pagos a plazos', 12, 240, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler con Opción a Compra', 'Contrato de alquiler que incluye opción de compra al finalizar', 12, 48, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler Temporal', 'Contrato de arrendamiento por período corto', 1, 5, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler de Oficina', 'Contrato para arrendamiento de espacios administrativos', 6, 24, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler de Bodega', 'Contrato para arrendamiento de espacios de almacenamiento', 6, 36, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Comodato', 'Contrato de préstamo gratuito de inmueble', 1, 12, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Subarrendamiento', 'Contrato de alquiler entre inquilino y tercero', 3, 12, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler Industrial', 'Contrato para arrendamiento de espacios industriales', 12, 60, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Fideicomiso Inmobiliario', 'Contrato de administración de inmueble en fideicomiso', 12, 120, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Alquiler Vacacional', 'Contrato de arrendamiento para uso turístico', 1, 3, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Arrendamiento Financiero', 'Contrato de leasing inmobiliario', 24, 120, 'A');
+INSERT INTO TipoContrato VALUES (seq_tipo_contrato.NEXTVAL, 'Permuta', 'Contrato de intercambio de inmuebles entre partes', 1, 1, 'I');
+COMMIT;

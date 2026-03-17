@@ -1,0 +1,16 @@
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Electro Servicios Honduras', 'Eléctrico', '9988-1234', 'electro@gmail.com', 'Instalaciones eléctricas, paneles, cableado', 5, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Fontanería Total', 'Plomería', '9877-5678', 'fontaneria@gmail.com', 'Tuberías, cisternas, bombas de agua', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Pinturas y Acabados Hnos. García', 'Pintura', '9766-9012', 'pinturasgarcia@gmail.com', 'Pintura interior, exterior, texturizado', 5, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'CarpinTech Honduras', 'Carpintería', '9655-3456', 'carpintech@gmail.com', 'Puertas, ventanas, muebles a medida', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Frío Total AC', 'Aire Acondicionado', '9544-7890', 'friototal@gmail.com', 'Instalación y mantenimiento de aires acondicionados', 5, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Jardines del Valle', 'Jardinería', '9433-1234', 'jardinesvalle@gmail.com', 'Diseño y mantenimiento de jardines', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Techos y Más', 'Techado', '9322-5678', 'techosymas@gmail.com', 'Reparación de techos, impermeabilización', 3, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Seguridad Integral HN', 'Seguridad', '9211-9012', 'segintegral@gmail.com', 'Cámaras, alarmas, control de acceso', 5, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Gas Hogar Honduras', 'Gas', '9100-3456', 'gashogar@gmail.com', 'Instalación y revisión de tuberías de gas', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Limpieza Profesional HN', 'Limpieza', '8999-7890', 'limpiezahn@gmail.com', 'Limpieza profunda, desinfección, fumigación', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Piscinas del Norte', 'Piscina', '8888-1234', 'piscinasnorte@gmail.com', 'Mantenimiento y construcción de piscinas', 5, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Estructuras y Concreto SA', 'Estructura', '8777-5678', 'estructurassa@gmail.com', 'Reparaciones estructurales, columnas, vigas', 4, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Impermeabilizaciones HN', 'Impermeabilización', '8666-9012', 'impermehn@gmail.com', 'Impermeabilización de losas y paredes', 3, 'A');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Ascensores Modernos CA', 'Ascensor', '8555-3456', 'ascensoresmodernos@gmail.com', 'Instalación y mantenimiento de ascensores', 5, 'I');
+INSERT INTO ProveedorServicio VALUES (seq_proveedor_servicio.NEXTVAL, 'Multiservicios El Maestro', 'General', '8444-7890', 'elmaestro@gmail.com', 'Servicios generales de mantenimiento', 3, 'A');
+COMMIT;

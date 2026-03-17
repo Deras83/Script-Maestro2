@@ -1,0 +1,11 @@
+INSERT INTO TransaccionesMetodosPago VALUES (1, 2, 8500.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (2, 6, 6500.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (3, 1, 15000.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (4, 2, 12000.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (5, 2, 10000.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (6, 7, 8500.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (7, 2, 6500.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (8, 1, 9000.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (9, 2, 7500.00, 'LPS');
+INSERT INTO TransaccionesMetodosPago VALUES (10, 3, 5000.00, 'LPS');
+COMMIT;

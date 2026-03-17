@@ -1,0 +1,11 @@
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-001', 'Pago renta febrero 2024', 'C', '/comprobantes/trx001.pdf', 1, 1);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-002', 'Pago renta febrero 2024', 'C', '/comprobantes/trx002.pdf', 2, 2);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-01', DATE '2024-02-01', 'TRX-2024-003', 'Pago renta comercial febrero 2024', 'C', '/comprobantes/trx003.pdf', 3, 3);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-004', 'Pago renta oficina febrero 2024', 'C', '/comprobantes/trx004.pdf', 4, 4);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-01', DATE '2024-02-01', 'TRX-2024-005', 'Pago renta bodega febrero 2024', 'C', '/comprobantes/trx005.pdf', 5, 5);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-03-05', DATE '2024-03-05', 'TRX-2024-006', 'Pago renta marzo 2024', 'C', '/comprobantes/trx006.pdf', 1, 1);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-03-05', DATE '2024-03-05', 'TRX-2024-007', 'Pago renta marzo 2024', 'P', '/comprobantes/trx007.pdf', 2, 2);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-008', 'Pago depósito garantía', 'C', '/comprobantes/trx008.pdf', 6, 6);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-009', 'Pago renta febrero 2024', 'C', '/comprobantes/trx009.pdf', 7, 7);
+INSERT INTO Transacciones VALUES (seq_transacciones.NEXTVAL, DATE '2024-02-05', DATE '2024-02-05', 'TRX-2024-010', 'Pago renta febrero 2024', 'A', '/comprobantes/trx010.pdf', 8, 8);
+COMMIT;

@@ -1,0 +1,16 @@
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'admin', 'admin@inmobiliaria.hn', 'Admin2024*', 'Carlos', 'Alberto', 'Martínez', 'López', DATE '2024-01-10', 'A', DATE '2024-03-01', 1);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'gerente01', 'gerente@inmobiliaria.hn', 'Gerente2024*', 'María', 'José', 'Rodríguez', 'Flores', DATE '2024-01-11', 'A', DATE '2024-03-01', 2);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'agente01', 'agente01@inmobiliaria.hn', 'Agente2024*', 'Juan', 'Pablo', 'Hernández', 'García', DATE '2024-01-12', 'A', DATE '2024-02-28', 3);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'agente02', 'agente02@inmobiliaria.hn', 'Agente2024*', 'Ana', 'Lucía', 'Sánchez', 'Reyes', DATE '2024-01-13', 'A', DATE '2024-02-27', 3);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'contador01', 'contador@inmobiliaria.hn', 'Conta2024*', 'Luis', 'Fernando', 'Torres', 'Mejía', DATE '2024-01-14', 'A', DATE '2024-03-01', 4);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'recep01', 'recepcion@inmobiliaria.hn', 'Recep2024*', 'Rosa', 'Elena', 'Padilla', 'Cruz', DATE '2024-01-15', 'A', DATE '2024-02-29', 5);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'tecnico01', 'tecnico@inmobiliaria.hn', 'Tecnico2024*', 'Pedro', 'Antonio', 'Díaz', 'Morales', DATE '2024-01-16', 'A', DATE '2024-02-25', 6);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'prop01', 'prop01@inmobiliaria.hn', 'Prop2024*', 'Sofía', 'Isabel', 'Aguilar', 'Vásquez', DATE '2024-01-17', 'A', DATE '2024-02-20', 7);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'prop02', 'prop02@inmobiliaria.hn', 'Prop2024*', 'Diego', 'Alejandro', 'Mendoza', 'Pineda', DATE '2024-01-18', 'A', DATE '2024-02-18', 7);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'inq01', 'inq01@inmobiliaria.hn', 'Inq2024*', 'Gabriela', 'María', 'Castillo', 'Ramos', DATE '2024-01-19', 'A', DATE '2024-02-15', 8);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'inq02', 'inq02@inmobiliaria.hn', 'Inq2024*', 'Roberto', 'Carlos', 'Suárez', 'Interiano', DATE '2024-01-20', 'A', DATE '2024-02-10', 8);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'auditor01', 'auditor@inmobiliaria.hn', 'Audit2024*', 'Karla', 'Paola', 'Matute', 'Zelaya', DATE '2024-01-21', 'A', DATE '2024-03-01', 9);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'agente03', 'agente03@inmobiliaria.hn', 'Agente2024*', 'Marcos', 'David', 'Ordóñez', 'Núñez', DATE '2024-01-22', 'A', DATE '2024-02-22', 3);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'recep02', 'recep02@inmobiliaria.hn', 'Recep2024*', 'Valeria', 'Cristina', 'Funez', 'Lagos', DATE '2024-01-23', 'I', NULL, 5);
+INSERT INTO UsuarioSistema VALUES (seq_usuario_sistema.NEXTVAL, 'gerente02', 'gerente02@inmobiliaria.hn', 'Gerente2024*', 'Héctor', 'Manuel', 'Barahona', 'Espinal', DATE '2024-01-24', 'A', DATE '2024-02-28', 2);
+COMMIT;

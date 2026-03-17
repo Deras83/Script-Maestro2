@@ -1,0 +1,16 @@
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Vigente', 1, 'A', 'Contrato activo y en pleno cumplimiento');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Vencido', 0, 'A', 'Contrato que ha superado su fecha de finalización');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Cancelado', 0, 'A', 'Contrato terminado por acuerdo entre las partes');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Suspendido', 0, 'A', 'Contrato pausado temporalmente por causas justificadas');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'En Renovación', 1, 'A', 'Contrato en proceso de renovación o renegociación');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Pendiente de Firma', 0, 'A', 'Contrato generado pero aún no firmado por las partes');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Rescindido', 0, 'A', 'Contrato terminado anticipadamente por incumplimiento');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'En Disputa', 0, 'A', 'Contrato con conflicto legal entre las partes');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Finalizado', 0, 'A', 'Contrato completado satisfactoriamente');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Borrador', 0, 'A', 'Contrato en etapa de elaboración');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'En Revisión', 0, 'A', 'Contrato siendo revisado por las partes involucradas');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Aprobado', 1, 'A', 'Contrato aprobado y listo para firma');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Congelado', 0, 'I', 'Contrato pausado indefinidamente');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Por Vencer', 1, 'A', 'Contrato próximo a su fecha de vencimiento');
+INSERT INTO EstadoContrato VALUES (seq_estado_contrato.NEXTVAL, 'Nulo', 0, 'I', 'Contrato declarado sin validez legal');
+COMMIT;

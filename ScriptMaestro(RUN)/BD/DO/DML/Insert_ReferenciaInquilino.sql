@@ -1,0 +1,16 @@
+INSERT INTO ReferenciaInquilino VALUES (1, 1);
+INSERT INTO ReferenciaInquilino VALUES (2, 2);
+INSERT INTO ReferenciaInquilino VALUES (3, 3);
+INSERT INTO ReferenciaInquilino VALUES (4, 4);
+INSERT INTO ReferenciaInquilino VALUES (5, 5);
+INSERT INTO ReferenciaInquilino VALUES (6, 6);
+INSERT INTO ReferenciaInquilino VALUES (7, 7);
+INSERT INTO ReferenciaInquilino VALUES (8, 8);
+INSERT INTO ReferenciaInquilino VALUES (9, 9);
+INSERT INTO ReferenciaInquilino VALUES (10, 10);
+INSERT INTO ReferenciaInquilino VALUES (11, 11);
+INSERT INTO ReferenciaInquilino VALUES (12, 12);
+INSERT INTO ReferenciaInquilino VALUES (13, 13);
+INSERT INTO ReferenciaInquilino VALUES (14, 14);
+INSERT INTO ReferenciaInquilino VALUES (15, 15);
+COMMIT;
